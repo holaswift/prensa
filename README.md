@@ -15,7 +15,7 @@ las fotos del equipo. Podéis usarlo libremente para hablar de hola Swift.
 ## En pocas palabras
 
 hola Swift es la comunidad de Swift en español: un sitio para quienes crean con Swift y las plataformas de Apple y quieren
-aprender, compartir y conocerse en su idioma. Organiza quedadas online cada mes en Discord, con presentaciones cortas en directo,
+aprender, compartir y conocerse en su idioma. Organiza sesiones online cada mes, con presentaciones cortas en directo,
 y prepara un encuentro en persona. La fundan Jon Ander Orcera, Alejandro Mohamad y Javier Segura.
 
 ## Qué hay

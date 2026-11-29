@@ -36,6 +36,12 @@ Producto y desarrollo · Chubby Studio
 Casi acaba siendo arqueólogo, pero cambió de idea al descubrir que no era tan emocionante como en Indiana Jones. Hace producto y desarrollo en Chubby Studio y en FitWoody, y es alumni del Apple Entrepreneur Camp.
 Foto: asier-g-morato.jpg
 
+## Cristian Díaz
+Ingeniero y artista técnico · Reality2713
+
+Ciudadano del mundo criado en Madrid y afincado en Berlín. Es cofundador de Reality2713, donde crean juegos como Phoeve y The Green Spurt para Apple Vision Pro, además de herramientas 3D como Gantry, Preflight y Shapemoss, y otras librerías open source. Escribe sobre shaders, RealityKit y accesibilidad. Antes de programar, pintaba.
+Foto: cristian-diaz.jpg
+
 ## Julio César Fernández Muñoz
 Evangelista · Apple Coding Academy
 
