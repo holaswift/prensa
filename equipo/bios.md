@@ -63,7 +63,7 @@ Foto: maria-clotilde-soriano.jpg
 ## Patricia Bedoya
 Diseño y desarrollo web · Chubby Studio
 
-Hace diseño y desarrollo web en Chubby Studio y en FitWoody, y es alumni del Apple Entrepreneur Camp. Ha creado la marca y la web de hola Swift.
+Hace diseño y desarrollo web en Chubby Studio y en FitWoody, y es alumni del Apple Entrepreneur Camp. Ha creado la identidad visual y el diseño original de hola Swift.
 Foto: patricia-bedoya.jpg
 
 ## Pol Piella Abadia

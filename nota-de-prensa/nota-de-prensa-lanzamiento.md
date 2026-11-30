@@ -31,7 +31,7 @@ Founders: Jon Ander Orcera, Alejandro Mohamad y Javier Segura
 Qué es: La comunidad de Swift en español
 Embajadores: 9 personas de la comunidad
 Formato: Sesiones online, en directo // Encuentro en persona en preparación
-Web y redes: holaswift.com · @hola_swift // En Bluesky, @holaswift.com. La web está hecha con SwiftWasm: Swift compilado a WebAssembly
+Web y redes: holaswift.com · @hola_swift // En Bluesky, @holaswift.com; en Reddit, r/holaswift. La web está hecha con SwiftWasm: Swift compilado a WebAssembly
 :::
 
 :::sobre Sobre hola Swift
