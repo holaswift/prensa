@@ -10,7 +10,7 @@ fecha: 1 de diciembre de 2026
 La impulsan **Jon Ander Orcera**, Project Manager de Apple Coding Academy, y **Alejandro Mohamad**, desarrollador de apps para plataformas Apple desde 2014. Les acompaña desde el primer día un grupo de embajadores de la comunidad: desarrolladores indie, ingenieros de iOS, docentes y diseñadores de distintas ciudades.
 
 > Detrás de cada gran app hay personas. Un iPhone puede ser cristal, metal y silicio. Hasta que alguien imagina algo.
-> — Del manifiesto de hola Swift
+> — Jon Ander Orcera, founder de hola Swift
 
 ## Qué ofrece
 
@@ -18,7 +18,7 @@ La impulsan **Jon Ander Orcera**, Project Manager de Apple Coding Academy, y **A
 - **Un encuentro en persona,** en preparación, para conocerse fuera de la pantalla.
 - **Un sitio donde preguntar** y compartir lo que cada uno está construyendo, desde quien empieza hasta quien publica en la App Store.
 
-> Detrás de cada gran app hay personas. hola Swift nace para que quienes crean con Swift en español se conozcan, aprendan juntos y se inspiren unos a otros.
+> Una comunidad no se mide únicamente por cuánto conocimiento contiene. Se mide por las ideas que despierta, la emoción que genera y las personas que inspira.
 > — Alejandro Mohamad, founder de hola Swift
 
 ## Cómo unirse
